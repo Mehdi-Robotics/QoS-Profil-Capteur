@@ -21,6 +21,7 @@ setup(
         'console_scripts': [
             'lidar_subscriber = qos_sensor_profiles.lidar_subscriber:main',
             'command_publisher = qos_sensor_profiles.command_publisher:main',
+            'fake_lidar_publisher = qos_sensor_profiles.fake_lidar_publisher:main',
         ],
     },
 )
